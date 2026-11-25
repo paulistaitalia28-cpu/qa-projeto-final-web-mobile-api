@@ -1,0 +1,2 @@
+ID,Caso de teste,Pré-condição,Etapas do teste,Resultado esperado,Resultado real,Status,Link de bug do Jira
+1,"Ao realizar o login no aplicativo Urban Scooter, o app apresenta um crash após alguns minutos de uso. Esse bug foi reportado à TripleTen pelo Tutor Alexandre, mas até o momento não houve retorno.",,,,,,
